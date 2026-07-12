@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mooring Eats — Top-rated Mediterranean & Middle Eastern restaurant in Toronto. Shawarma, falafel, kabab, salads, and catering. Visit us at 2481 Lake Shore Blvd W, Etobicoke." />
+  <meta name="theme-color" content="#46C2B4" />
+  <title>Mooring Eats — Top Rated Shawarma & Mediterranean in Toronto</title>
+
+  <!-- Preconnect + Google Fonts: Poppins (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome (social icons + UI icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       STICKY NAVBAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <!-- Brand -->
+      <a href="#home" class="brand" aria-label="Mooring Eats — home">
+        <span class="brand-mark"><i class="fa-solid fa-utensils"></i></span>
+        <span class="brand-text">Mooring<span class="brand-accent">Eats</span></span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#story" class="nav-link">Our Story</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#offers" class="nav-link">Offers</a>
+        <a href="#catering" class="nav-link">Catering</a>
+        <a href="#loyalty" class="nav-link">Loyalty</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- CTA + mobile toggle -->
+      <div class="nav-cta">
+        <a href="#order" class="btn btn-primary btn-pill">Order Now</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#story" class="mobile-link">Our Story</a>
+      <a href="#menu" class="mobile-link">Menu</a>
+      <a href="#offers" class="mobile-link">Offers</a>
+      <a href="#catering" class="mobile-link">Catering</a>
+      <a href="#loyalty" class="mobile-link">Loyalty</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="#order" class="btn btn-primary btn-pill mobile-order">Order Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="home">
+      <!-- Background image with overlay -->
+      <div class="hero-bg" role="img" aria-label="Fresh Mediterranean dishes — shawarma wraps, falafel, hummus, and salads"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-inner">
+        <!-- Hero content card -->
+        <div class="hero-card reveal">
+          <p class="hero-tagline">Top Rated Shawarma in Toronto</p>
+          <h1 class="hero-title">
+            Mediterranean Cuisine — Shawarma, Falafel, Kabab, Salad &amp; More
+          </h1>
+          <p class="hero-sub">
+            Family recipes from Syria, made fresh from scratch every day since 1940.
+            Dine in, take out, or get it delivered hot to your door across the GTA.
+          </p>
+
+          <!-- CTA grid -->
+          <div class="hero-cta-grid">
+            <a href="#menu" class="btn btn-primary btn-pill">See Menu</a>
+            <a href="#order" class="btn btn-ghost btn-pill">Order Online</a>
+            <a href="#catering" class="btn btn-ghost btn-pill">Catering</a>
+            <a href="#giftcards" class="btn btn-ghost btn-pill">Gift Cards</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick info bar -->
+      <div class="hero-infobar">
+        <div class="container hero-infobar-inner">
+          <a href="https://maps.google.com/?q=2481+Lake+Shore+Blvd+W+Etobicoke" target="_blank" rel="noopener" class="infobar-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>2481 Lake Shore Blvd W, Etobicoke</span>
+          </a>
+          <a href="tel:+14162537171" class="infobar-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>(416) 253-7171</span>
+          </a>
+          <div class="infobar-item infobar-hours">
+            <i class="fa-solid fa-clock"></i>
+            <span>Open Daily · 11:30 AM – 10:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 1 — CORE STORY & PILLARS (3-column grid)
+         ========================================================= -->
+    <section class="section pillars" id="story">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Why Mooring Eats</p>
+          <h2 class="section-title">A taste of the Mediterranean, rooted in Toronto</h2>
+          <p class="section-sub">
+            Three things keep our regulars coming back week after week — the story behind the food,
+            the recipes we make from scratch every morning, and the bright little spot on Lake Shore
+            where it all comes together.
+          </p>
+        </header>
+
+        <div class="pillars-grid">
+          <!-- Card 1: Our Story -->
+          <article class="pillar-card reveal">
+            <div class="pillar-icon"><i class="fa-solid fa-heart"></i></div>
+            <h3 class="pillar-title">Our Story</h3>
+            <p class="pillar-text">
+              From Syria to Toronto — built with love and experience. Our family brought
+              generations of cooking tradition across the world and planted it on Lake Shore Blvd.
+              Every wrap, every plate, and every sauce carries that journey, served warm to our
+              neighbours in South Etobicoke.
+            </p>
+            <a href="#story" class="pillar-link">Read our story <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <!-- Card 2: Our Menu -->
+          <article class="pillar-card reveal" style="--delay:120ms">
+            <div class="pillar-icon"><i class="fa-solid fa-book-open"></i></div>
+            <h3 class="pillar-title">Our Menu</h3>
+            <p class="pillar-text">
+              Authentic recipes made fresh daily from scratch, using a recipe that goes back to 1940.
+              Slow-marinated shawarma, hand-rolled falafel, char-grilled kababs, and bright salads —
+              nothing pre-made, nothing frozen, nothing rushed.
+            </p>
+            <a href="#menu" class="pillar-link">Browse the menu <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+
+          <!-- Card 3: Our Location -->
+          <article class="pillar-card reveal" style="--delay:240ms">
+            <div class="pillar-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+            <h3 class="pillar-title">Our Location</h3>
+            <p class="pillar-text">
+              Visit us in South Etobicoke for dine-in, takeout, or catering pickup. We're easy to
+              reach from Mimico, Long Branch, and Humber Bay — with free parking out front and a
+              patio that catches the lake breeze all summer long.
+            </p>
+            <a href="https://maps.google.com/?q=2481+Lake+Shore+Blvd+W+Etobicoke" target="_blank" rel="noopener" class="pillar-link">Get directions <i class="fa-solid fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2 — CATERING SHOWCASE (split layout)
+         ========================================================= -->
+    <section class="section catering" id="catering">
+      <div class="container catering-grid">
+        <!-- Image side -->
+        <div class="catering-media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=80"
+            alt="Family-style Mediterranean platters with hummus, falafel, salads, and grilled meats"
+            loading="lazy" />
+          <div class="catering-badge">
+            <span class="badge-num">25+</span>
+            <span class="badge-label">Trays Catered Weekly</span>
+          </div>
+        </div>
+
+        <!-- Text side -->
+        <div class="catering-body reveal" style="--delay:120ms">
+          <p class="eyebrow">Catering</p>
+          <h2 class="section-title">Bring the flavours of Mooring Eats to your next event</h2>
+          <p class="catering-text">
+            Perfect for office lunches, parties, and gatherings across the GTA. Our catering trays
+            feed groups of 10 to 200+ — built around your guests, your schedule, and your budget.
+            Choose from mixed grill platters, vegetarian mezze spreads, build-your-own shawarma bars,
+            and dessert trays. We deliver hot, set it up if you'd like, and pick up the empties.
+          </p>
+
+          <ul class="catering-list">
+            <li><i class="fa-solid fa-check"></i> Hot delivery across Toronto &amp; the GTA</li>
+            <li><i class="fa-solid fa-check"></i> Vegetarian, vegan &amp; halal-friendly options</li>
+            <li><i class="fa-solid fa-check"></i> Same-day orders welcome before 2 PM</li>
+            <li><i class="fa-solid fa-check"></i> Eco-friendly trays &amp; serving utensils included</li>
+          </ul>
+
+          <div class="catering-cta">
+            <a href="#order" class="btn btn-primary btn-pill">View Catering Menu</a>
+            <a href="tel:+14162537171" class="btn btn-ghost btn-pill">Call (416) 253-7171</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3 — LOYALTY / FREE FOOD BANNER
+         ========================================================= -->
+    <section class="section loyalty" id="loyalty">
+      <div class="container">
+        <div class="loyalty-banner reveal">
+          <div class="loyalty-bg" aria-hidden="true"></div>
+          <div class="loyalty-content">
+            <p class="eyebrow eyebrow-light">Mooring Rewards</p>
+            <h2 class="loyalty-title">Free Food Is One Click Away</h2>
+            <p class="loyalty-text">
+              Join now and start earning. For every dollar you spend on shawarma, platters, and
+              catering, you unlock points you can cash in for free food — wraps, sides, even full
+              family trays. No app to download. No membership fee. Just sign up and eat.
+            </p>
+            <a href="#join" class="btn btn-white btn-pill loyalty-cta">Join Now</a>
+
+            <div class="loyalty-stats">
+              <div class="loyalty-stat">
+                <span class="stat-num">1 pt</span>
+                <span class="stat-label">per $1 spent</span>
+              </div>
+              <div class="loyalty-stat">
+                <span class="stat-num">100 pts</span>
+                <span class="stat-label">= free wrap</span>
+              </div>
+              <div class="loyalty-stat">
+                <span class="stat-num">500 pts</span>
+                <span class="stat-label">= family platter</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4 — FAQ ACCORDION
+         ========================================================= -->
+    <section class="section faq" id="faq">
+      <div class="container faq-container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Good to Know</p>
+          <h2 class="section-title">Frequently Asked Questions — Mooring Eats FAQ</h2>
+          <p class="section-sub">
+            Everything you might want to know before your first (or fiftieth) visit. Still curious?
+            Call us at <a href="tel:+14162537171" class="inline-link">(416) 253-7171</a> — a real
+            person picks up.
+          </p>
+        </header>
+
+        <div class="accordion reveal" id="faqAccordion">
+          <!-- Item 1 -->
+          <div class="acc-item">
+            <button class="acc-header" aria-expanded="false" aria-controls="faq1">
+              <span class="acc-q">Is all your food halal?</span>
+              <span class="acc-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="acc-body" id="faq1" role="region">
+              <div class="acc-body-inner">
+                <p>
+                  Yes — 100% of our meat is certified halal. We source from trusted local halal
+                  butchers in the GTA and never mix halal and non-halal proteins in our kitchen.
+                  You can order anything off the menu with full confidence, from chicken shawarma
+                  to beef kabab to lamb chops, and know it has been prepared to halal standards
+                  from sourcing to grill.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="acc-item">
+            <button class="acc-header" aria-expanded="false" aria-controls="faq2">
+              <span class="acc-q">What vegetarian or vegan options do you have?</span>
+              <span class="acc-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="acc-body" id="faq2" role="region">
+              <div class="acc-body-inner">
+                <p>
+                  Plenty. Our falafel is made fresh every morning from chickpeas and herbs — fully
+                  vegan. We also serve a roasted eggplant wrap, fattoush and tabbouleh salads,
+                  hummus, baba ganoush, mujaddara (lentils and rice), and stuffed grape leaves.
+                  Most items can be made vegan by swapping the garlic sauce for tahini. Just tell
+                  the cashier and we'll happily walk you through what's vegan today.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="acc-item">
+            <button class="acc-header" aria-expanded="false" aria-controls="faq3">
+              <span class="acc-q">Can I get Mooring Eats delivered to my door?</span>
+              <span class="acc-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="acc-body" id="faq3" role="region">
+              <div class="acc-body-inner">
+                <p>
+                  Absolutely. We deliver directly through our website for addresses within ~8 km of
+                  the restaurant, and we partner with Uber Eats, SkipTheDishes, and DoorDash for
+                  wider coverage across Toronto and Etobicoke. Direct online orders get priority
+                  prep and earn loyalty points — so we always recommend ordering from us first.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="acc-item">
+            <button class="acc-header" aria-expanded="false" aria-controls="faq4">
+              <span class="acc-q">What type of food do you serve?</span>
+              <span class="acc-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="acc-body" id="faq4" role="region">
+              <div class="acc-body-inner">
+                <p>
+                  Mediterranean and Middle Eastern, with a Syrian kitchen at the heart of it all.
+                  Expect chicken and beef shawarma, hand-rolled falafel, char-grilled kababs, shish
+                  tawook, fresh fattoush and tabbouleh, creamy hummus, and warm pita — plus build-
+                  your-own wraps, combo plates, and family trays built for sharing. Recipes our
+                  family has cooked since 1940, served the fast-casual Toronto way.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="acc-item">
+            <button class="acc-header" aria-expanded="false" aria-controls="faq5">
+              <span class="acc-q">Do you offer catering or large orders?</span>
+              <span class="acc-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="acc-body" id="faq5" role="region">
+              <div class="acc-body-inner">
+                <p>
+                  Yes — catering is one of the things we're best known for. We handle office
+                  lunches, birthday parties, weddings, film-set craft services, and community
+                  events across the GTA. Trays feed 10 to 200+ guests and we can deliver hot, set
+                  up chafing dishes, and accommodate halal, vegetarian, and vegan dietary needs.
+                  Call us at (416) 253-7171 or hit "View Catering Menu" above to start planning.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer" id="contact">
+    <!-- Main footer -->
+    <div class="container footer-grid">
+      <!-- Brand column -->
+      <div class="footer-col footer-brand">
+        <a href="#home" class="brand brand-light">
+          <span class="brand-mark"><i class="fa-solid fa-utensils"></i></span>
+          <span class="brand-text">Mooring<span class="brand-accent">Eats</span></span>
+        </a>
+        <p class="footer-tagline">
+          Top-rated Mediterranean &amp; Middle Eastern cooking in Toronto —
+          fresh, halal, and made from scratch since 1940.
+        </p>
+
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="Yelp"><i class="fa-brands fa-yelp"></i></a>
+          <a href="#" class="social-icon" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <!-- Contact column -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact</h4>
+        <ul class="footer-list">
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+14162537171">(416) 253-7171</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:infomooringeats@gmail.com">infomooringeats@gmail.com</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <a href="https://maps.google.com/?q=2481+Lake+Shore+Blvd+W+Etobicoke" target="_blank" rel="noopener">2481 Lake Shore Blvd W, Etobicoke</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Hours column -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Working Hours</h4>
+        <ul class="footer-list footer-hours">
+          <li><span>Monday</span><span>11:30 AM – 10:00 PM</span></li>
+          <li><span>Tuesday</span><span>11:30 AM – 10:00 PM</span></li>
+          <li><span>Wednesday</span><span>11:30 AM – 10:00 PM</span></li>
+          <li><span>Thursday</span><span>11:30 AM – 10:00 PM</span></li>
+          <li><span>Friday</span><span>11:30 AM – 10:00 PM</span></li>
+          <li><span>Saturday</span><span>11:30 AM – 10:00 PM</span></li>
+          <li><span>Sunday</span><span>11:30 AM – 10:00 PM</span></li>
+        </ul>
+      </div>
+
+      <!-- Explore column -->
+      <div class="footer-col">
+        <h4 class="footer-heading">Explore</h4>
+        <ul class="footer-list">
+          <li><a href="#menu">Full Menu</a></li>
+          <li><a href="#catering">Catering Trays</a></li>
+          <li><a href="#loyalty">Loyalty Rewards</a></li>
+          <li><a href="#giftcards">Gift Cards</a></li>
+          <li><a href="#careers" class="footer-careers">Careers — We're Hiring</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Social bar / bottom strip -->
+    <div class="footer-bar">
+      <div class="container footer-bar-inner">
+        <div class="footer-bar-left">
+          <a href="#" class="bar-social" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="bar-social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="bar-social" aria-label="Yelp"><i class="fa-brands fa-yelp"></i></a>
+        </div>
+        <p class="footer-copy">
+          © <span id="year"></span> Mooring Eats ·
+          <a href="https://maps.google.com/?q=2481+Lake+Shore+Blvd+W+Etobicoke" target="_blank" rel="noopener">2481 Lake Shore Blvd W, Etobicoke</a>
+        </p>
+        <a href="#" class="footer-review">Review Us <i class="fa-solid fa-star"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top floating button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
